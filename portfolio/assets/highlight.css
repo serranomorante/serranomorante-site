@@ -1,0 +1,42 @@
+/* Estilos de resaltado de código compatibles con las clases de Pandoc/skylighting. */
+.sourceCode { background: transparent; }
+code span.al { color: #b91c1c; font-weight: 600; }
+code span.an { color: #6b7280; font-style: italic; }
+code span.at { color: #7c3aed; }
+code span.bn { color: #0369a1; }
+code span.bu { color: #0369a1; }
+code span.cf { color: #7c3aed; font-weight: 600; }
+code span.ch { color: #047857; }
+code span.cn { color: #0369a1; }
+code span.co { color: #6b7280; font-style: italic; }
+code span.cv { color: #6b7280; font-style: italic; }
+code span.do { color: #6b7280; font-style: italic; }
+code span.dt { color: #b45309; }
+code span.dv { color: #0369a1; }
+code span.er { color: #b91c1c; font-weight: 600; }
+code span.ex { color: #0369a1; }
+code span.fl { color: #0369a1; }
+code span.fu { color: #7c3aed; }
+code span.im { color: #0369a1; }
+code span.in { color: #0369a1; }
+code span.kw { color: #7c3aed; font-weight: 600; }
+code span.op { color: #374151; }
+code span.ot { color: #b45309; }
+code span.pp { color: #b45309; }
+code span.re { color: #b91c1c; }
+code span.sc { color: #047857; }
+code span.ss { color: #047857; }
+code span.st { color: #047857; }
+code span.va { color: #0f766e; }
+code span.vs { color: #047857; }
+code span.wa { color: #b45309; }
+@media (prefers-color-scheme: dark) {
+  code span.kw, code span.cf, code span.fu { color: #c4b5fd; }
+  code span.st, code span.ch, code span.ss, code span.sc, code span.vs { color: #86efac; }
+  code span.dv, code span.bn, code span.fl, code span.im, code span.in, code span.cn, code span.bu, code span.ex { color: #7dd3fc; }
+  code span.co, code span.cv, code span.an, code span.do { color: #94a3b8; }
+  code span.dt, code span.ot, code span.pp, code span.wa { color: #fcd34d; }
+  code span.al, code span.er, code span.re { color: #fca5a5; }
+  code span.va { color: #5eead4; }
+  code span.op { color: #cbd5e1; }
+}

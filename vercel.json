@@ -1,0 +1,5 @@
+{
+  "buildCommand": "echo static",
+  "installCommand": "echo no-install",
+  "outputDirectory": "portfolio"
+}

@@ -1,0 +1,13 @@
+/* Fallback local de estilos para el marcado matemático generado por Pandoc.
+   No requiere JavaScript ni recursos remotos. */
+.math {
+  font-family: "KaTeX_Main", "Latin Modern Math", Cambria Math, STIX Two Math, serif;
+  font-size: 1.03em;
+}
+.math.display {
+  display: block;
+  margin: 1.1rem 0;
+  overflow-x: auto;
+  text-align: center;
+}
+.math.inline { white-space: nowrap; }
